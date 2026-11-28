@@ -1,4 +1,6 @@
 Reaction-aware hypergraph learning of chemical representations with LARK | Nature Catalysis | Submission rejected
+Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Revision requested: The corresponding author needs to make revisions to this submission.
+Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Revision requested: The corresponding author needs to make revisions to this submission.
 Learning alignment topology improves structural variant discovery from long-read sequencing | Nature Communications | Peer review
 RetroMind enables human-guided comparison of AI-generated retrosynthetic routes | Nature Biotechnology | Submission rejected
 Reprogrammed infection-state cells orchestrate intercellular immune signaling in Medicago roots against Phytophthora | Nature Communications | Revision requested: The corresponding author needs to make revisions to this submission.
@@ -9,8 +11,6 @@ Inferring gene associations from molecular structure for drug synergy prediction
 Large-Scale Multi-Reference Sequence Alignment with HAlign-5 | Nature Methods | Submission rejected
 Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome | Nature Communications | Submission accepted
 Needs action Inferring gene associations from molecular structure for drug synergy prediction with limited annotation | Nature Computational Science | Recommended for transfer: You need to choose another journal.
-Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Peer review
-Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Peer review
 Reaction-aware hypergraph learning of chemical representations with LARK | Nature Machine Intelligence | Transfer completed
 A Novel Support Bio-Sequence-Guided Model with Application to Epigenetic Modification Prediction | Nature Communications | Submission rejected
 Long-range stromal–immune communication reorganizes response niches in oral squamous cell carcinoma | Nature Communications | Submission rejected
