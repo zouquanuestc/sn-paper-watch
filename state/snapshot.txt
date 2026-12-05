@@ -1,6 +1,6 @@
-Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Technical checks
-Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Technical checks
-Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Technical checks
+Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Peer review
+Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Peer review
+Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Peer review
 Reaction-aware hypergraph learning of chemical representations with LARK | Nature Catalysis | Submission rejected
 Learning alignment topology improves structural variant discovery from long-read sequencing | Nature Communications | Peer review
 RetroMind enables human-guided comparison of AI-generated retrosynthetic routes | Nature Biotechnology | Submission rejected
