@@ -1,5 +1,5 @@
+Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Biotechnology | Editorial assignment
 Biosecurity Screening of Obfuscated Bacterial Virulence-Factor Sequences via DuetScreen | Nature Machine Intelligence | Peer review
-Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Biotechnology | Technical checks
 Reprogrammed infection-state cells orchestrate intercellular immune signaling in Medicago roots against Phytophthora | Nature Communications | Editorial assignment
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
