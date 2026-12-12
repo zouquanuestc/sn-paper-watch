@@ -1,6 +1,6 @@
+Reprogrammed infection-state cells orchestrate intercellular immune signaling in Medicago roots against Phytophthora | Nature Communications | Editorial assignment
 Unifying molecular spectrum simulation and structure elucidation | Nature | Technical checks
 Biosecurity Screening of Obfuscated Bacterial Virulence-Factor Sequences via DuetScreen | Nature Machine Intelligence | Peer review
-Reprogrammed infection-state cells orchestrate intercellular immune signaling in Medicago roots against Phytophthora | Nature Communications | Technical checks
 RetroMind enables human-guided comparison of AI-generated retrosynthetic routes | Nature Biotechnology | Recommended for transfer: The corresponding author needs to choose another journal.
 Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Biotechnology | Editorial assignment
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
