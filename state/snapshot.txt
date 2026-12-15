@@ -1,8 +1,10 @@
+Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Methods | Editorial assignment
+Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Biotechnology | Recommended for transfer: The corresponding author needs to choose another journal.
+Semantic-level multimodal molecular learning inspired by biological concept formation via soft matching | Nature Communications | Editorial assignment
 Unifying molecular spectrum simulation and structure elucidation | Nature | Editorial assignment
 Biosecurity Screening of Obfuscated Bacterial Virulence-Factor Sequences via DuetScreen | Nature Machine Intelligence | Peer review
 Reprogrammed infection-state cells orchestrate intercellular immune signaling in Medicago roots against Phytophthora | Nature Communications | Editorial assignment
 RetroMind enables human-guided comparison of AI-generated retrosynthetic routes | Nature Biotechnology | Recommended for transfer: The corresponding author needs to choose another journal.
-Chimera resolves closely related species in metagenomes as reference genomes accumulate | Nature Biotechnology | Editorial assignment
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
 Graph-based Contrastive and Consistency-preserving Subspace Multi-view Clustering | Applied Intelligence | Submission accepted
@@ -18,7 +20,6 @@ Reaction-aware hypergraph learning of chemical representations with LARK | Natur
 A Novel Support Bio-Sequence-Guided Model with Application to Epigenetic Modification Prediction | Nature Communications | Submission rejected
 Long-range stromal–immune communication reorganizes response niches in oral squamous cell carcinoma | Nature Communications | Submission rejected
 The monkey regulome provides insight into origin and evolution of regulatory element across primates | Nature Genetics | Submission rejected
-Semantic-level multimodal molecular learning inspired by biological concept formation via soft matching | Nature Communications | Revision requested: The corresponding author needs to make revisions to this submission.
 PauseNet: base-resolution prediction and interpretation of pausing-associated transcription profiles from DNA sequence | Nature Communications | Submission rejected
 scMomer: a pretraining framework for inferring robust cellular representations from single-cell transcriptomes | Nature Communications | Submission accepted
 A Novel Support Bio-Sequence-Guided Model with Application to Epigenetic Modification Prediction | Nature Computational Science | Submission rejected
